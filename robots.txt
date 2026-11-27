@@ -1,0 +1,5 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://chistopat.github.io/cyprus-schengen-monitor/sitemap.xml
+Sitemap: https://chistopat.github.io/cyprus-schengen-monitor/sitemap.txt
